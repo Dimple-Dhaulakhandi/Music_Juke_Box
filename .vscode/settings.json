@@ -1,0 +1,9 @@
+{
+    "java.project.sourcePaths": [
+        "Music_Juke_Box\\src",
+        "Music_Juke_Box\\lib"
+    ],
+    "java.project.referencedLibraries": [
+        "c:\\Users\\dhaul\\Desktop\\Music_System\\Music_Juke_Box\\lib\\mysql-connector-j-9.5.0.jar"
+    ]
+}
